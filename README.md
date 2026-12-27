@@ -6,7 +6,6 @@ I spent 8 years running community operations at scale: **250K+ player community,
 
 ## Selected work
 
-- **[job-match-radar](https://github.com/ozlar34/job-match-radar)**: self-hosted **n8n + Supabase** pipeline that scrapes listings, scores them against a personal rubric, and emails a weekly digest, with an **eval + guardrail harness** regression-testing the LLM scorer. Production automation, not a demo.
 - **[llm-judge-evals](https://github.com/ozlar34/llm-judge-evals)**: a dependency-free harness for keeping an **LLM-as-judge** honest: gate tests on documented mis-scores, a **human-in-the-loop** guardrail, and version-keyed drift detection.
 - **[claude-code-skills](https://github.com/ozlar34/claude-code-skills)**: Claude Code skills I built for my own stack: capture, handoff, and knowledge-ops utilities across Obsidian, Notion, and NotebookLM.
 - **[second-brain-system](https://github.com/ozlar34/second-brain-system)**: a self-documenting knowledge + automation system: Obsidian as the canonical store, Claude Code + Hermes as the activation layer, local models as the offline/private tier, drift tripwires + memory lifecycle as guardrails.
