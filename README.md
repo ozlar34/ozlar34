@@ -7,8 +7,7 @@ I spent 8 years running community operations at scale: **250K+ player community,
 ## Selected work
 
 - **[llm-judge-evals](https://github.com/ozlar34/llm-judge-evals)**: a dependency-free harness for keeping an **LLM-as-judge** honest: gate tests on documented mis-scores, a **human-in-the-loop** guardrail, and version-keyed drift detection.
-- **[claude-code-skills](https://github.com/ozlar34/claude-code-skills)**: Claude Code skills I built for my own stack: capture, handoff, and knowledge-ops utilities across Obsidian, Notion, and NotebookLM.
-- **[second-brain-system](https://github.com/ozlar34/second-brain-system)**: a self-documenting knowledge + automation system: Obsidian as the canonical store, Claude Code + Hermes as the activation layer, local models as the offline/private tier, drift tripwires + memory lifecycle as guardrails.
+- **[claude-code-skills](https://github.com/ozlar34/claude-code-skills)**: two Claude Code skills I use myself: session handoff, and a council that puts one question to Gemini, Codex and Claude and checks the answers against the files.
 
 ## Stack
 
@@ -26,4 +25,4 @@ I spent 8 years running community operations at scale: **250K+ player community,
 
 ---
 
-<sub><i>Last updated: June 2026</i></sub>
+<sub><i>Last updated: December 2026</i></sub>
